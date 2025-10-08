@@ -12,6 +12,12 @@
         nom: <input type="text" name="" id="">
         <input type="submit" value="envoyer" name="ok">
     </form>
+    <?php
+    if ($_SERVER['REQUEST_METHOD'] == 'post') {
+
+        echo " modifier";
+    }
+    ?>
 </body>
 
 </html>
